@@ -138,33 +138,23 @@ export default function Visualization() {
 
         {/* Charts grid */}
         <div className="viz-grid">
-          <div className="card" style={{gridColumn:"span 2"}}>
-            <div className="card-head"><span className="card-num">01</span><span className="card-title">Crime & GBV trend — {year}</span></div>
-            <div className="card-body"><LineChart labels={trendData.labels} datasets={trendData.datasets}/></div>
-          </div>
-
           <div className="card">
-            <div className="card-head"><span className="card-num">02</span><span className="card-title">Cases by crime type</span></div>
+            <div className="card-head"><span className="card-num">01</span><span className="card-title">Cases by crime type</span></div>
             <div className="card-body"><BarChart labels={crimeByType.labels} datasets={crimeByType.datasets}/></div>
           </div>
 
           <div className="card">
-            <div className="card-head"><span className="card-num">03</span><span className="card-title">Victim gender breakdown</span></div>
+            <div className="card-head"><span className="card-num">02</span><span className="card-title">Victim gender breakdown</span></div>
             <div className="card-body"><PieChart labels={genderData.labels} data={genderData.data} colors={genderData.colors}/></div>
           </div>
 
-          <div className="card" style={{gridColumn:"span 2"}}>
-            <div className="card-head"><span className="card-num">04</span><span className="card-title">Total crimes vs GBV by region</span></div>
-            <div className="card-body"><BarChart labels={regionData.labels} datasets={regionData.datasets}/></div>
-          </div>
-
           <div className="card">
-            <div className="card-head"><span className="card-num">05</span><span className="card-title">Victim age distribution</span></div>
+            <div className="card-head"><span className="card-num">03</span><span className="card-title">Victim age distribution</span></div>
             <div className="card-body"><BarChart labels={ageData.labels} datasets={ageData.datasets}/></div>
           </div>
 
           <div className="card">
-            <div className="card-head"><span className="card-num">06</span><span className="card-title">Key metrics — {year}</span></div>
+            <div className="card-head"><span className="card-num">04</span><span className="card-title">Key metrics — {year}</span></div>
             <div className="card-body">
               {[["Total crimes recorded", Math.round(17430*yearMultiplier).toLocaleString()],
                 ["GBV / IPV cases",        Math.round(3830*yearMultiplier).toLocaleString()],

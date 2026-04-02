@@ -2,12 +2,9 @@ import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 const features = [
-  { icon:"📊", title:"Crime Data Dashboard",       desc:"Interactive charts and maps showing crime trends across regions, crime types, and time periods." },
-  { icon:"🔍", title:"Data Visualization",          desc:"Deep-dive visual analytics — bar charts, pie charts, line trends, and heatmaps of crime patterns." },
+  { icon:"�", title:"Data Visualization",          desc:"Deep-dive visual analytics — bar charts, pie charts, line trends, and heatmaps of crime patterns." },
   { icon:"🤖", title:"GBV Risk Prediction",         desc:"ML-powered tool that assesses intimate partner violence risk using demographic and behavioural factors." },
   { icon:"📈", title:"Trend Analysis",              desc:"Year-over-year comparisons and monthly breakdowns to identify emerging patterns." },
-  { icon:"⚡", title:"Scenario Testing",            desc:"Change individual risk factors and see real-time impact on predicted risk scores." },
-  { icon:"📋", title:"Case Management",             desc:"Save and track assessments over time with per-user case history and CSV export." },
 ];
 
 export default function Home() {

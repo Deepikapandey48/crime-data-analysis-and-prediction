@@ -6,8 +6,6 @@ import { useAuth } from "../context/AuthContext";
 const CRIME_STATS = [
   { label:"Total Cases",    value:"24,831", sub:"All time",       color:"var(--accent)"  },
   { label:"GBV Cases",      value:"6,214",  sub:"Last 12 months", color:"var(--high)"    },
-  { label:"Resolved",       value:"18,450", sub:"74.3% rate",     color:"var(--low)"     },
-  { label:"Pending Review", value:"1,245",  sub:"Needs action",   color:"var(--mid)"     },
 ];
 
 const MONTHLY = {
@@ -129,17 +127,6 @@ function Overview() {
         <div className="card">
           <div className="card-head"><span className="card-num">02</span><span className="card-title">Crime type breakdown</span></div>
           <div className="card-body"><DoughnutChart data={CRIME_TYPES.data} labels={CRIME_TYPES.labels} colors={CRIME_TYPES.colors}/></div>
-        </div>
-        <div className="card">
-          <div className="card-head"><span className="card-num">03</span><span className="card-title">Top regions by cases</span></div>
-          <div className="card-body">
-            <table className="tbl">
-              <thead><tr><th>Region</th><th>Cases</th><th>Level</th></tr></thead>
-              <tbody>{REGION_DATA.sort((a,b)=>b[1]-a[1]).slice(0,5).map(([r,c,l])=>(
-                <tr key={r}><td>{r}</td><td className="mono">{c.toLocaleString()}</td><td><RiskBadge level={l}/></td></tr>
-              ))}</tbody>
-            </table>
-          </div>
         </div>
       </div>
     </div>
