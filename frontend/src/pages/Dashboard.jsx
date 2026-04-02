@@ -120,12 +120,8 @@ function Overview() {
         ))}
       </div>
       <div className="dash-grid">
-        <div className="card span2">
-          <div className="card-head"><span className="card-num">01</span><span className="card-title">Monthly crime trend (2024)</span></div>
-          <div className="card-body"><LineChart data={MONTHLY.data} labels={MONTHLY.labels}/></div>
-        </div>
         <div className="card">
-          <div className="card-head"><span className="card-num">02</span><span className="card-title">Crime type breakdown</span></div>
+          <div className="card-head"><span className="card-num">01</span><span className="card-title">Crime type breakdown</span></div>
           <div className="card-body"><DoughnutChart data={CRIME_TYPES.data} labels={CRIME_TYPES.labels} colors={CRIME_TYPES.colors}/></div>
         </div>
       </div>
